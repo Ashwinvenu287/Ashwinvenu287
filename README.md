@@ -50,16 +50,19 @@ An AI-powered conversational application designed to support vehicle insurance w
 **Tech:** Python · LangChain · LangGraph · Google Gemini · FastAPI · Streamlit
 
 
-### 📄 Smart Resume Screening & Job Matching System
+### 📄 Intelligent NLP-Based Resume Screening System
 
-An NLP-based project focused on comparing resumes with job descriptions using text similarity techniques.
+A full-stack NLP application that evaluates and ranks resumes against job descriptions using text similarity and skill matching techniques.
 
-- Text preprocessing and feature extraction
-- TF-IDF-based text representation
-- Cosine similarity for resume–job description matching
-- Skill-gap identification, where implemented
+- Resume parsing and text preprocessing
+- Skill extraction using spaCy and phrase matching
+- TF-IDF and cosine similarity for resume–job description matching
+- Weighted scoring, candidate ranking and skill-gap identification
+- Flask REST API and React-based user interface
 
-**Tech:** Python · Pandas · Scikit-learn · TF-IDF · Cosine Similarity
+**Tech:** Python · spaCy · Scikit-learn · TF-IDF · Flask · React
+
+🔗 [View Repository](https://github.com/Ashwinvenu287/resume-screening-system)
 
 
 ### 🏠 House Price Prediction
