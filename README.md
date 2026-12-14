@@ -60,7 +60,7 @@ A full-stack NLP application that evaluates and ranks resumes against job descri
 - Weighted scoring, candidate ranking and skill-gap identification
 - Flask REST API and React-based user interface
 
-**Tech:** Python · spaCy · Scikit-learn · TF-IDF · Flask · React
+**Tech:** Python · spaCy · Scikit-learn · TF-IDF · Flask 
 
 🔗 [View Repository](https://github.com/Ashwinvenu287/resume-screening-system)
 
